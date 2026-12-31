@@ -1,0 +1,426 @@
+{
+  "$defs": {
+    "Action": {
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "title": "Actor",
+          "type": "string"
+        },
+        "role": {
+          "title": "Role",
+          "type": "string"
+        },
+        "at": {
+          "title": "At",
+          "type": "string"
+        },
+        "before": {
+          "title": "Before",
+          "type": "integer"
+        },
+        "after": {
+          "title": "After",
+          "type": "integer"
+        },
+        "op": {
+          "title": "Op",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "old": {
+          "title": "Old",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        }
+      },
+      "required": [
+        "actor",
+        "role",
+        "at",
+        "before",
+        "after",
+        "op",
+        "reason",
+        "key",
+        "old",
+        "value"
+      ],
+      "title": "Action",
+      "type": "object"
+    },
+    "Link": {
+      "additionalProperties": false,
+      "properties": {
+        "target": {
+          "title": "Target",
+          "type": "string"
+        },
+        "revision": {
+          "title": "Revision",
+          "type": "integer"
+        },
+        "kind": {
+          "enum": [
+            "same_sample_record",
+            "corrected_report_for",
+            "followup_sample_for",
+            "unresolved_candidate"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "decision": {
+          "enum": [
+            "rejected",
+            "approved"
+          ],
+          "title": "Decision",
+          "type": "string"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        },
+        "reviewer": {
+          "title": "Reviewer",
+          "type": "string"
+        },
+        "atRevision": {
+          "title": "Atrevision",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "target",
+        "revision",
+        "kind",
+        "decision",
+        "evidence",
+        "reviewer",
+        "atRevision"
+      ],
+      "title": "Link",
+      "type": "object"
+    },
+    "Page": {
+      "additionalProperties": false,
+      "properties": {
+        "size": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Size",
+          "type": "array"
+        },
+        "rendered": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Rendered",
+          "type": "array"
+        },
+        "crop": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Crop",
+          "type": "array"
+        },
+        "rotation": {
+          "title": "Rotation",
+          "type": "integer"
+        },
+        "transform": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Transform",
+          "type": "array"
+        },
+        "tokens": {
+          "items": {
+            "$ref": "#/$defs/Token"
+          },
+          "title": "Tokens",
+          "type": "array"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        }
+      },
+      "required": [
+        "size",
+        "rendered",
+        "crop",
+        "rotation",
+        "transform",
+        "tokens",
+        "method"
+      ],
+      "title": "Page",
+      "type": "object"
+    },
+    "Proposal": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "raw": {
+          "title": "Raw",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        },
+        "page": {
+          "title": "Page",
+          "type": "integer"
+        },
+        "refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Refs",
+          "type": "array"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "unresolved",
+            "human_confirmed",
+            "rejected",
+            "superseded"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "key",
+        "raw",
+        "value",
+        "page",
+        "refs",
+        "reason",
+        "status"
+      ],
+      "title": "Proposal",
+      "type": "object"
+    },
+    "Token": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "polygon": {
+          "items": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array"
+          },
+          "title": "Polygon",
+          "type": "array"
+        },
+        "level": {
+          "enum": [
+            "word",
+            "span",
+            "line"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Score"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "polygon",
+        "level",
+        "score"
+      ],
+      "title": "Token",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0",
+      "title": "Schemaversion",
+      "type": "string"
+    },
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Hash",
+      "type": "string"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "mime": {
+      "title": "Mime",
+      "type": "string"
+    },
+    "bytes": {
+      "title": "Bytes",
+      "type": "integer"
+    },
+    "classification": {
+      "enum": [
+        "synthetic",
+        "public",
+        "private",
+        "unclassified"
+      ],
+      "title": "Classification",
+      "type": "string"
+    },
+    "storage": {
+      "title": "Storage",
+      "type": "string"
+    },
+    "run": {
+      "title": "Run",
+      "type": "string"
+    },
+    "engine": {
+      "title": "Engine",
+      "type": "string"
+    },
+    "config": {
+      "title": "Config",
+      "type": "string"
+    },
+    "language": {
+      "title": "Language",
+      "type": "string"
+    },
+    "started": {
+      "title": "Started",
+      "type": "string"
+    },
+    "status": {
+      "title": "Status",
+      "type": "string"
+    },
+    "pages": {
+      "items": {
+        "$ref": "#/$defs/Page"
+      },
+      "title": "Pages",
+      "type": "array"
+    },
+    "fields": {
+      "items": {
+        "$ref": "#/$defs/Proposal"
+      },
+      "title": "Fields",
+      "type": "array"
+    },
+    "rev": {
+      "title": "Rev",
+      "type": "integer"
+    },
+    "audit": {
+      "items": {
+        "$ref": "#/$defs/Action"
+      },
+      "title": "Audit",
+      "type": "array"
+    },
+    "approved": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Approved"
+    },
+    "concern": {
+      "title": "Concern",
+      "type": "string"
+    },
+    "disposition": {
+      "title": "Disposition",
+      "type": "string"
+    },
+    "links": {
+      "items": {
+        "$ref": "#/$defs/Link"
+      },
+      "title": "Links",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "hash",
+    "name",
+    "mime",
+    "bytes",
+    "classification",
+    "storage",
+    "run",
+    "engine",
+    "config",
+    "language",
+    "started",
+    "status",
+    "pages",
+    "fields",
+    "rev",
+    "audit",
+    "approved",
+    "concern",
+    "disposition",
+    "links"
+  ],
+  "title": "Record",
+  "type": "object"
+}

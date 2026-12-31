@@ -1,0 +1,50 @@
+{
+  "name": "neertrace",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "packageManager": "npm@10.9.2",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/assets.mjs && vite apps/web",
+    "build": "node scripts/assets.mjs && tsc --noEmit && vite build apps/web && node scripts/cache.mjs",
+    "check": "npm run build && tsx --test tests/domain.test.ts && node scripts/py.mjs -m pytest -q && node scripts/journey.mjs",
+    "demo:seed": "node scripts/py.mjs -m neertrace.generate",
+    "benchmark:smoke": "node scripts/py.mjs -m neertrace.bench smoke",
+    "benchmark:local": "node scripts/py.mjs -m neertrace.bench extended",
+    "kaggle:prepare": "node scripts/prepare.mjs",
+    "finalize": "node scripts/py.mjs -m neertrace.finalize",
+    "submission:build": "node scripts/report.mjs",
+    "demo:record": "node scripts/journey.mjs record",
+    "local": "node scripts/py.mjs -m neertrace.server"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "6.0.2",
+    "@fontsource/ibm-plex-sans": "6.0.2",
+    "@fontsource/noto-sans-devanagari": "6.0.1",
+    "@fontsource/source-serif-4": "6.0.3",
+    "@tesseract.js-data/eng": "1.0.0",
+    "@tesseract.js-data/hin": "1.0.0",
+    "ajv": "8.21.0",
+    "decimal.js": "10.6.0",
+    "idb-keyval": "6.3.0",
+    "lucide-react": "1.98.0",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tesseract.js": "7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "json-schema-to-typescript": "16.0.0",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "tsx": "4.23.18",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

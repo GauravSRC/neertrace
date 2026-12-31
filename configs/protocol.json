@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "seed": 41709,
+  "families": 12,
+  "bundles": 24,
+  "dev": 6,
+  "calibration": 3,
+  "test": 3,
+  "standard": [
+    0,
+    4,
+    8,
+    11
+  ],
+  "smoke": [
+    0,
+    4,
+    8
+  ],
+  "rules": "1.0",
+  "reread": {
+    "crops": 2,
+    "attempts": 1,
+    "default": false
+  },
+  "language": "latin",
+  "models": {
+    "rapid": "rapidocr-onnxruntime==1.4.4",
+    "vlm": "ibm-granite/granite-docling-v2-500m",
+    "gemini": "gemini-3.5-flash-lite"
+  }
+}

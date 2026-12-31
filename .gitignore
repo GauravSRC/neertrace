@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+artifacts/
+incoming/
+private_data/
+.vercel/
+.env*
+!.env.example
+apps/web/public/
+*.log
+test-results/
+playwright-report/

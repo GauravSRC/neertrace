@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+itsdangerous
+argon2-cffi
+httpx
+pypdfium2
+reportlab
+pillow
+psutil
+pytest
+ruff
+jsonschema
