@@ -3,6 +3,10 @@ import { read, type Item } from "./read";
 import { download } from "./main";
 import { values, keys } from "../../../packages/domain";
 type Score = {
+  interval: number[];
+  supported: number;
+  family: Record<string, number[]>;
+  mode: Record<string, number[]>;
   n: number;
   exact: number;
   proposed: number;
@@ -14,6 +18,9 @@ type Score = {
   confusion: Record<string, Record<string, number>>;
 };
 type EvidenceFile = {
+  origin: string;
+  stages: Record<string, Record<string, number>>;
+  packages: Record<string, string>;
   run: string;
   source: string;
   metrics: Record<string, Score>;
@@ -44,8 +51,37 @@ export function Evidence() {
         <>
           <p>{data.scope}</p>
           <small>
-            {data.run} · {data.source}
+            {data.origin} · {data.run} · {data.source}
           </small>
+          <div className="tiles measures">
+            {["one-pass", "rules", "reread"].map((k) => {
+              const v = data.metrics[k];
+              return (
+                <section className="panel" key={k}>
+                  <small>{k} · exact tuples</small>
+                  <h2>
+                    {v.exact} / {v.n}
+                  </h2>
+                  <progress
+                    aria-label={k + " exact rows"}
+                    value={v.exact}
+                    max={v.n}
+                  />
+                  <small>
+                    Case bootstrap 95% range ·{" "}
+                    {v.interval
+                      .map((n) => (100 * n).toFixed(1) + "%")
+                      .join(" – ")}
+                  </small>
+                </section>
+              );
+            })}
+          </div>
+          <p>
+            PDFium + RapidOCR (PP-OCRv4). Rules withhold flagged proposals.
+            Reread tries at most two uncertain crops. The intervals describe
+            this synthetic sample only.
+          </p>
           <div className="panel table">
             <table>
               <thead>
@@ -71,9 +107,7 @@ export function Evidence() {
                     </td>
                     <td>{v.proposed}</td>
                     <td>{v.regions}</td>
-                    <td>
-                      {v.p50} / {v.p95}
-                    </td>
+                    <td>{v.p50 == null ? "—" : v.p50 + " / " + v.p95}</td>
                     <td>{v.failed}</td>
                   </tr>
                 ))}
@@ -89,6 +123,49 @@ export function Evidence() {
                 .join("  ·  ")}
             </p>
           ))}
+          <details className="panel">
+            <summary>Qualifier errors · one pass</summary>
+            {Object.entries(data.metrics["one-pass"].confusion).map(
+              ([q, counts]) => (
+                <p key={q}>
+                  <code>{q}</code> →{" "}
+                  {Object.entries(counts)
+                    .map(([name, n]) => name + " × " + n)
+                    .join(" · ")}
+                </p>
+              ),
+            )}
+          </details>
+          <details className="panel">
+            <summary>Source types, layouts and model versions</summary>
+            {(["mode", "family"] as const).map((k) => (
+              <p key={k}>
+                {k} ·{" "}
+                {Object.entries(data.metrics["one-pass"][k])
+                  .map(([name, pair]) => name + " " + pair.join("/"))
+                  .join(" · ")}
+              </p>
+            ))}
+            <p>
+              {Object.entries(data.packages)
+                .map(([k, v]) => k + " " + v)
+                .join(" · ")}
+            </p>
+            <p>
+              {["vlm", "gemini"]
+                .map(
+                  (k) =>
+                    k +
+                    " " +
+                    (data.metrics[k]
+                      ? "measured"
+                      : data.stages[k]
+                        ? "incomplete or unavailable"
+                        : "not run"),
+                )
+                .join(" · ")}
+            </p>
+          </details>
           <h3>Recorded failures</h3>
           {data.examples.map((v, i) => (
             <div className="panel" key={i}>

@@ -1,0 +1,1148 @@
+{
+  "artifact": "d7f3459d48efbf3f91d557b2a43182ff4815bf86d02de3fb0e540756807fcd56",
+  "chromium": "161.0.8219.4",
+  "counts": {
+    "ok": 84
+  },
+  "examples": [
+    {
+      "engine": "one-pass",
+      "expected": ">=1.0",
+      "id": "817996939a98bbe4",
+      "predicted": "mismatch"
+    },
+    {
+      "engine": "one-pass",
+      "expected": "not detected",
+      "id": "817996939a98bbe4",
+      "predicted": "mismatch"
+    },
+    {
+      "engine": "reread",
+      "expected": ">=1.0",
+      "id": "817996939a98bbe4",
+      "predicted": "mismatch"
+    },
+    {
+      "engine": "reread",
+      "expected": "not detected",
+      "id": "817996939a98bbe4",
+      "predicted": "mismatch"
+    }
+  ],
+  "fingerprint": {
+    "apps/web/src/main.tsx": "f5425e958b658fcc24d62886a05a14cc3efd30cb568357e9b30676731585de44",
+    "apps/web/src/read.ts": "7af1eceda298e71fab57d515bc10142864ec664253422b5f783a3766e026f2f9",
+    "configs/protocol.json": "1d5ff4275ca2c291a3586240607b501ffc9210090002c8b49e27ccd387779873",
+    "data/labels/0.png": "365d98508f1f549db12cac4b27b5340ec1e079f3de1d2fae10a7ada6ebc23b64",
+    "data/labels/1.png": "36538e8a252d882a5b7ee6b58950df6e61aad5c99a17d6d2935ebd25f005b51a",
+    "data/labels/2.png": "6d5c7e193eb5c9a44190e4b40e5f81742df1f7eb2c23674210e89d7d7985e373",
+    "data/labels/3.png": "664896a890020cef5bc3e6a94d26659b72a5c4d2ec06cc046800aff235047882",
+    "data/labels/4.png": "7c14f6719073bbea4457a2b8ce6a1c43e58609c334c6a5b7bcbf0c8d651dbece",
+    "data/labels/5.png": "eeaba203733c7c8581f54bcf820e355d691bba7a411643ca2cde1811422e41fe",
+    "data/labels/6.png": "73c4d1092a4b75d637ef576c9bdcd6291a843cb27459cb4cc968e35cba2f3761",
+    "data/labels/7.png": "d2320a7694a347114aae226a47a630a69b5dd0d14e439632f9ab47c8a024949d",
+    "data/labels/8.png": "3ae7dba748bf964853e671a74b723d37bbfcba64984d5b92c35991e42b341f97",
+    "data/labels/title.png": "f0f7a1cd3c6152d1dd4ab6e1508f230e10e2b69749062131ea155d3ee0711878",
+    "ocr.txt": "e2f55f9d0ccaeaa6b7ddf7434991fbbbb5cb09ab5580122b4f8124538feba831",
+    "package-lock.json": "18d3b4323a807e87bb324476adab42fc1b2aa164c835be631d5f3b09c981069b",
+    "packages/contracts/record.json": "f7ff0caea6513bcd06073438bf1517878e710465fe57af46407db3988aa33e43",
+    "packages/contracts/types.ts": "764c4507bd350553dccce4000622f2b8a83bf148eccf5d9d3b5cdfcfedf4e23f",
+    "packages/contracts/vectors.json": "e0658d1632b596ec6b5f3742ac104aeb59170791b0e25df1a90e382ba735502c",
+    "packages/domain/index.ts": "d6db6e35c68181ebe8b7ef31310ca824e2cd63d02439f6c20806e1af68b3998d",
+    "python/neertrace/__init__.py": "9afd7b5cda5bcc3cdabc17a44f6f670c4f31d5adde9797edd796b0edac5b2bbe",
+    "python/neertrace/bench.py": "dbbf40c884a03416bac3d848c2de7cb7c1dd544446a9d25aa536e605100a3324",
+    "python/neertrace/domain.py": "63cfd7163bca564e121b2fcd20c86f539c8bd4bed3a0f8e1bbc8e105742abd11",
+    "python/neertrace/extract.py": "13ba7e18aadd25590b88072efb88e2054f1f5255e5443faa177679c15d02a5e9",
+    "python/neertrace/generate.py": "67b4bf6e6632e0bb5ec75868f4d29f3f305c6f2b1342c3a38ad238d37c27afd7",
+    "python/neertrace/metrics.py": "1b3b57829ab3f616a7a7a9cbfdb5989652cb20820aa06af04cbc4def4b099d2c",
+    "python/neertrace/optional.py": "b12c9a6b861899c0dc9e1caaf3b262c01b137a590526af8a43a546c58be13c91",
+    "python/neertrace/server.py": "41f7d209280bf980573bf5fab12d41ba97e7ec09a8092d354ec5b9d5c82a1387",
+    "requirements.txt": "106eb54fd4fb0c8a19fab3a8f94644123f59c5a6ddd728a398e699a5bc4db23b",
+    "scripts/assets.mjs": "06cb4625f5774e793950d8631501a854aa97038859d515b81e90efa217ca88ee",
+    "scripts/sw.js": "a2e3bb2a05137132ae6beb751d7c5532758c8f1ad5d24d291bdcb3709f3f4ef8"
+  },
+  "firstOCRms": 93422,
+  "hardware": "Windows CPU",
+  "metrics": {
+    "abstain": {
+      "blanks": 4,
+      "cases": 12,
+      "concernKept": 0,
+      "confusion": {
+        "<": {
+          "missing": 5
+        },
+        "=": {
+          "missing": 17
+        },
+        ">=": {
+          "missing": 2
+        },
+        "bdl": {
+          "missing": 4
+        },
+        "blank": {
+          "missing": 4
+        },
+        "blq": {
+          "missing": 3
+        },
+        "not_detected": {
+          "missing": 3
+        },
+        "not_tested": {
+          "missing": 1
+        },
+        "range": {
+          "missing": 3
+        }
+      },
+      "correctLinks": 0,
+      "documents": 21,
+      "effect": {
+        "standard": [
+          0,
+          38
+        ]
+      },
+      "exact": 0,
+      "failed": 0,
+      "falseFill": 0,
+      "family": {
+        "10": [
+          0,
+          14
+        ],
+        "11": [
+          0,
+          10
+        ],
+        "9": [
+          0,
+          14
+        ]
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "language": {
+        "bi": [
+          0,
+          12
+        ],
+        "en": [
+          0,
+          14
+        ],
+        "hi": [
+          0,
+          12
+        ]
+      },
+      "links": 0,
+      "maxSampledMiB": 105,
+      "mode": {
+        "native": [
+          0,
+          9
+        ],
+        "photo": [
+          0,
+          17
+        ],
+        "scan": [
+          0,
+          12
+        ]
+      },
+      "n": 38,
+      "ocrCalls": 0,
+      "p50": null,
+      "p95": null,
+      "pairs": 9,
+      "perField": {
+        "Analyte": [
+          0,
+          38
+        ],
+        "Collected": [
+          0,
+          21
+        ],
+        "Issuer": [
+          0,
+          21
+        ],
+        "Kind": [
+          0,
+          21
+        ],
+        "Reported": [
+          0,
+          21
+        ],
+        "Result": [
+          0,
+          38
+        ],
+        "Sample": [
+          0,
+          21
+        ],
+        "Site": [
+          0,
+          21
+        ],
+        "Unit": [
+          0,
+          38
+        ]
+      },
+      "positive": 3,
+      "proposed": 0,
+      "regions": 0,
+      "rereads": 0,
+      "supported": 0,
+      "unresolvedLinks": 9,
+      "wrongSame": 0
+    },
+    "browser": {
+      "blanks": 4,
+      "cases": 12,
+      "concernKept": 9,
+      "confusion": {
+        "<": {
+          "<": 2,
+          "blank": 2,
+          "missing": 1
+        },
+        "=": {
+          "=": 13,
+          "blank": 2,
+          "missing": 2
+        },
+        ">=": {
+          ">=": 2
+        },
+        "bdl": {
+          "bdl": 2,
+          "missing": 2
+        },
+        "blank": {
+          "blank": 3,
+          "unknown": 1
+        },
+        "blq": {
+          "blq": 3
+        },
+        "not_detected": {
+          "missing": 1,
+          "not_detected": 2
+        },
+        "not_tested": {
+          "not_tested": 1
+        },
+        "range": {
+          "blank": 1,
+          "missing": 1,
+          "range": 1
+        }
+      },
+      "correctLinks": 2,
+      "documents": 21,
+      "effect": {
+        "standard": [
+          15,
+          38
+        ]
+      },
+      "exact": 15,
+      "failed": 0,
+      "falseFill": 1,
+      "family": {
+        "10": [
+          9,
+          14
+        ],
+        "11": [
+          6,
+          10
+        ],
+        "9": [
+          0,
+          14
+        ]
+      },
+      "interval": [
+        0.1163,
+        0.6944
+      ],
+      "language": {
+        "bi": [
+          7,
+          12
+        ],
+        "en": [
+          8,
+          14
+        ],
+        "hi": [
+          0,
+          12
+        ]
+      },
+      "links": 2,
+      "maxSampledMiB": null,
+      "mode": {
+        "native": [
+          3,
+          9
+        ],
+        "photo": [
+          8,
+          17
+        ],
+        "scan": [
+          4,
+          12
+        ]
+      },
+      "n": 38,
+      "ocrCalls": 19,
+      "p50": 1615,
+      "p95": 4962,
+      "pairs": 9,
+      "perField": {
+        "Analyte": [
+          25,
+          38
+        ],
+        "Collected": [
+          14,
+          21
+        ],
+        "Issuer": [
+          14,
+          21
+        ],
+        "Kind": [
+          14,
+          21
+        ],
+        "Reported": [
+          14,
+          21
+        ],
+        "Result": [
+          25,
+          38
+        ],
+        "Sample": [
+          9,
+          21
+        ],
+        "Site": [
+          14,
+          21
+        ],
+        "Unit": [
+          25,
+          38
+        ]
+      },
+      "positive": 3,
+      "proposed": 26,
+      "regions": 26,
+      "rereads": 0,
+      "supported": 15,
+      "unresolvedLinks": 6,
+      "wrongSame": 1
+    },
+    "naive": {
+      "blanks": 4,
+      "cases": 12,
+      "concernKept": 0,
+      "confusion": {
+        "<": {
+          "=": 3,
+          "missing": 2
+        },
+        "=": {
+          "=": 8,
+          "missing": 9
+        },
+        ">=": {
+          "=": 1,
+          "missing": 1
+        },
+        "bdl": {
+          "=": 1,
+          "missing": 3
+        },
+        "blank": {
+          "=": 3,
+          "missing": 1
+        },
+        "blq": {
+          "=": 3
+        },
+        "not_detected": {
+          "missing": 3
+        },
+        "not_tested": {
+          "missing": 1
+        },
+        "range": {
+          "=": 2,
+          "missing": 1
+        }
+      },
+      "correctLinks": 0,
+      "documents": 21,
+      "effect": {
+        "standard": [
+          0,
+          38
+        ]
+      },
+      "exact": 0,
+      "failed": 0,
+      "falseFill": 3,
+      "family": {
+        "10": [
+          0,
+          14
+        ],
+        "11": [
+          0,
+          10
+        ],
+        "9": [
+          0,
+          14
+        ]
+      },
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "language": {
+        "bi": [
+          0,
+          12
+        ],
+        "en": [
+          0,
+          14
+        ],
+        "hi": [
+          0,
+          12
+        ]
+      },
+      "links": 0,
+      "maxSampledMiB": 105,
+      "mode": {
+        "native": [
+          0,
+          9
+        ],
+        "photo": [
+          0,
+          17
+        ],
+        "scan": [
+          0,
+          12
+        ]
+      },
+      "n": 38,
+      "ocrCalls": 0,
+      "p50": null,
+      "p95": null,
+      "pairs": 9,
+      "perField": {
+        "Analyte": [
+          2,
+          38
+        ],
+        "Collected": [
+          0,
+          21
+        ],
+        "Issuer": [
+          0,
+          21
+        ],
+        "Kind": [
+          0,
+          21
+        ],
+        "Reported": [
+          0,
+          21
+        ],
+        "Result": [
+          3,
+          38
+        ],
+        "Sample": [
+          0,
+          21
+        ],
+        "Site": [
+          0,
+          21
+        ],
+        "Unit": [
+          15,
+          38
+        ]
+      },
+      "positive": 3,
+      "proposed": 0,
+      "regions": 0,
+      "rereads": 0,
+      "supported": 0,
+      "unresolvedLinks": 9,
+      "wrongSame": 0
+    },
+    "native": {
+      "blanks": 4,
+      "cases": 12,
+      "concernKept": 3,
+      "confusion": {
+        "<": {
+          "blank": 3,
+          "missing": 2
+        },
+        "=": {
+          "=": 3,
+          "blank": 7,
+          "missing": 7
+        },
+        ">=": {
+          ">=": 1,
+          "missing": 1
+        },
+        "bdl": {
+          "blank": 1,
+          "missing": 3
+        },
+        "blank": {
+          "blank": 3,
+          "unknown": 1
+        },
+        "blq": {
+          "blank": 3
+        },
+        "not_detected": {
+          "missing": 2,
+          "not_detected": 1
+        },
+        "not_tested": {
+          "missing": 1
+        },
+        "range": {
+          "blank": 1,
+          "missing": 1,
+          "range": 1
+        }
+      },
+      "correctLinks": 0,
+      "documents": 21,
+      "effect": {
+        "standard": [
+          2,
+          38
+        ]
+      },
+      "exact": 2,
+      "failed": 0,
+      "falseFill": 1,
+      "family": {
+        "10": [
+          2,
+          14
+        ],
+        "11": [
+          0,
+          10
+        ],
+        "9": [
+          0,
+          14
+        ]
+      },
+      "interval": [
+        0.0,
+        0.1136
+      ],
+      "language": {
+        "bi": [
+          1,
+          12
+        ],
+        "en": [
+          1,
+          14
+        ],
+        "hi": [
+          0,
+          12
+        ]
+      },
+      "links": 0,
+      "maxSampledMiB": 54,
+      "mode": {
+        "native": [
+          2,
+          9
+        ],
+        "photo": [
+          0,
+          17
+        ],
+        "scan": [
+          0,
+          12
+        ]
+      },
+      "n": 38,
+      "ocrCalls": 0,
+      "p50": 62,
+      "p95": 109,
+      "pairs": 9,
+      "perField": {
+        "Analyte": [
+          4,
+          38
+        ],
+        "Collected": [
+          4,
+          21
+        ],
+        "Issuer": [
+          4,
+          21
+        ],
+        "Kind": [
+          4,
+          21
+        ],
+        "Reported": [
+          4,
+          21
+        ],
+        "Result": [
+          6,
+          38
+        ],
+        "Sample": [
+          3,
+          21
+        ],
+        "Site": [
+          4,
+          21
+        ],
+        "Unit": [
+          4,
+          38
+        ]
+      },
+      "positive": 3,
+      "proposed": 6,
+      "regions": 6,
+      "rereads": 0,
+      "supported": 2,
+      "unresolvedLinks": 9,
+      "wrongSame": 0
+    },
+    "one-pass": {
+      "blanks": 4,
+      "cases": 12,
+      "concernKept": 9,
+      "confusion": {
+        "<": {
+          "<": 2,
+          "blank": 2,
+          "missing": 1
+        },
+        "=": {
+          "=": 13,
+          "blank": 2,
+          "missing": 2
+        },
+        ">=": {
+          ">=": 2
+        },
+        "bdl": {
+          "bdl": 2,
+          "missing": 2
+        },
+        "blank": {
+          "blank": 4
+        },
+        "blq": {
+          "blq": 3
+        },
+        "not_detected": {
+          "missing": 1,
+          "not_detected": 2
+        },
+        "not_tested": {
+          "not_tested": 1
+        },
+        "range": {
+          "blank": 1,
+          "missing": 1,
+          "range": 1
+        }
+      },
+      "correctLinks": 0,
+      "documents": 21,
+      "effect": {
+        "standard": [
+          9,
+          38
+        ]
+      },
+      "exact": 9,
+      "failed": 0,
+      "falseFill": 0,
+      "family": {
+        "10": [
+          5,
+          14
+        ],
+        "11": [
+          2,
+          10
+        ],
+        "9": [
+          2,
+          14
+        ]
+      },
+      "interval": [
+        0.0333,
+        0.4419
+      ],
+      "language": {
+        "bi": [
+          4,
+          12
+        ],
+        "en": [
+          5,
+          14
+        ],
+        "hi": [
+          0,
+          12
+        ]
+      },
+      "links": 0,
+      "maxSampledMiB": 105,
+      "mode": {
+        "native": [
+          3,
+          9
+        ],
+        "photo": [
+          0,
+          17
+        ],
+        "scan": [
+          6,
+          12
+        ]
+      },
+      "n": 38,
+      "ocrCalls": 19,
+      "p50": 1844,
+      "p95": 18797,
+      "pairs": 9,
+      "perField": {
+        "Analyte": [
+          25,
+          38
+        ],
+        "Collected": [
+          14,
+          21
+        ],
+        "Issuer": [
+          10,
+          21
+        ],
+        "Kind": [
+          14,
+          21
+        ],
+        "Reported": [
+          14,
+          21
+        ],
+        "Result": [
+          26,
+          38
+        ],
+        "Sample": [
+          10,
+          21
+        ],
+        "Site": [
+          8,
+          21
+        ],
+        "Unit": [
+          25,
+          38
+        ]
+      },
+      "positive": 3,
+      "proposed": 26,
+      "regions": 26,
+      "rereads": 0,
+      "supported": 9,
+      "unresolvedLinks": 9,
+      "wrongSame": 0
+    },
+    "reread": {
+      "blanks": 4,
+      "cases": 12,
+      "concernKept": 9,
+      "confusion": {
+        "<": {
+          "<": 2,
+          "blank": 2,
+          "missing": 1
+        },
+        "=": {
+          "=": 13,
+          "blank": 2,
+          "missing": 2
+        },
+        ">=": {
+          ">=": 2
+        },
+        "bdl": {
+          "bdl": 2,
+          "missing": 2
+        },
+        "blank": {
+          "blank": 4
+        },
+        "blq": {
+          "blq": 3
+        },
+        "not_detected": {
+          "missing": 1,
+          "not_detected": 2
+        },
+        "not_tested": {
+          "not_tested": 1
+        },
+        "range": {
+          "blank": 1,
+          "missing": 1,
+          "range": 1
+        }
+      },
+      "correctLinks": 0,
+      "documents": 21,
+      "effect": {
+        "standard": [
+          9,
+          38
+        ]
+      },
+      "exact": 9,
+      "failed": 0,
+      "falseFill": 0,
+      "family": {
+        "10": [
+          5,
+          14
+        ],
+        "11": [
+          2,
+          10
+        ],
+        "9": [
+          2,
+          14
+        ]
+      },
+      "interval": [
+        0.0333,
+        0.4419
+      ],
+      "language": {
+        "bi": [
+          4,
+          12
+        ],
+        "en": [
+          5,
+          14
+        ],
+        "hi": [
+          0,
+          12
+        ]
+      },
+      "links": 0,
+      "maxSampledMiB": 105,
+      "mode": {
+        "native": [
+          3,
+          9
+        ],
+        "photo": [
+          0,
+          17
+        ],
+        "scan": [
+          6,
+          12
+        ]
+      },
+      "n": 38,
+      "ocrCalls": 19,
+      "p50": 2203,
+      "p95": 38860,
+      "pairs": 9,
+      "perField": {
+        "Analyte": [
+          25,
+          38
+        ],
+        "Collected": [
+          14,
+          21
+        ],
+        "Issuer": [
+          10,
+          21
+        ],
+        "Kind": [
+          14,
+          21
+        ],
+        "Reported": [
+          14,
+          21
+        ],
+        "Result": [
+          26,
+          38
+        ],
+        "Sample": [
+          10,
+          21
+        ],
+        "Site": [
+          8,
+          21
+        ],
+        "Unit": [
+          25,
+          38
+        ]
+      },
+      "positive": 3,
+      "proposed": 26,
+      "regions": 26,
+      "rereads": 11,
+      "supported": 9,
+      "unresolvedLinks": 9,
+      "wrongSame": 0
+    },
+    "rules": {
+      "blanks": 4,
+      "cases": 12,
+      "concernKept": 9,
+      "confusion": {
+        "<": {
+          "<": 2,
+          "missing": 3
+        },
+        "=": {
+          "=": 13,
+          "missing": 4
+        },
+        ">=": {
+          ">=": 2
+        },
+        "bdl": {
+          "bdl": 2,
+          "missing": 2
+        },
+        "blank": {
+          "missing": 4
+        },
+        "blq": {
+          "blq": 3
+        },
+        "not_detected": {
+          "missing": 1,
+          "not_detected": 2
+        },
+        "not_tested": {
+          "not_tested": 1
+        },
+        "range": {
+          "missing": 2,
+          "range": 1
+        }
+      },
+      "correctLinks": 0,
+      "documents": 21,
+      "effect": {
+        "standard": [
+          9,
+          38
+        ]
+      },
+      "exact": 9,
+      "failed": 0,
+      "falseFill": 0,
+      "family": {
+        "10": [
+          5,
+          14
+        ],
+        "11": [
+          2,
+          10
+        ],
+        "9": [
+          2,
+          14
+        ]
+      },
+      "interval": [
+        0.0333,
+        0.4419
+      ],
+      "language": {
+        "bi": [
+          4,
+          12
+        ],
+        "en": [
+          5,
+          14
+        ],
+        "hi": [
+          0,
+          12
+        ]
+      },
+      "links": 0,
+      "maxSampledMiB": 105,
+      "mode": {
+        "native": [
+          3,
+          9
+        ],
+        "photo": [
+          0,
+          17
+        ],
+        "scan": [
+          6,
+          12
+        ]
+      },
+      "n": 38,
+      "ocrCalls": 19,
+      "p50": 1844,
+      "p95": 18797,
+      "pairs": 9,
+      "perField": {
+        "Analyte": [
+          25,
+          38
+        ],
+        "Collected": [
+          14,
+          21
+        ],
+        "Issuer": [
+          10,
+          21
+        ],
+        "Kind": [
+          14,
+          21
+        ],
+        "Reported": [
+          14,
+          21
+        ],
+        "Result": [
+          26,
+          38
+        ],
+        "Sample": [
+          10,
+          21
+        ],
+        "Site": [
+          8,
+          21
+        ],
+        "Unit": [
+          25,
+          38
+        ]
+      },
+      "positive": 3,
+      "proposed": 17,
+      "regions": 26,
+      "rereads": 0,
+      "supported": 9,
+      "unresolvedLinks": 9,
+      "wrongSame": 0
+    }
+  },
+  "models": {
+    "ch_PP-OCRv4_det_infer.onnx": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+    "ch_PP-OCRv4_rec_infer.onnx": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+    "ch_ppocr_mobile_v2.0_cls_infer.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "config.yaml": "bf94a1da4cba828e67b1d61e27cee14d9e7da27c9f272e04048a17e41ae97332"
+  },
+  "nativeSource": "6faaac065f4f1deef9a52eab601a4b9e819ed1d4",
+  "packages": {
+    "onnxruntime": "1.32.0",
+    "pillow": "13.0.0",
+    "pypdfium2": "5.16.1",
+    "rapidocr-onnxruntime": "1.4.4",
+    "reportlab": "5.2.0"
+  },
+  "plan": "d9401977a673d227350700b820b61a0f4733ba734e54afd668d2965cc03ef1ab",
+  "profile": "standard",
+  "run": "16342ab64f79-4fb3ab51",
+  "runStarted": "2026-12-31T12:15:07.755172+00:00",
+  "scope": "48 synthetic cases · 84 single-page documents · 21 held-out documents · 3 held-out layouts",
+  "source": "6faaac065f4f1deef9a52eab601a4b9e819ed1d4",
+  "sourceSet": "de731ea0a43c228f455bf5bdb36abcbe40ca54acf1bbcc45b5ea40943775f693",
+  "stages": {
+    "rapid": {
+      "ok": 84
+    }
+  },
+  "status": {
+    "authority": "not_run",
+    "benchmark": "measured_synthetic",
+    "calibration": "not_run",
+    "human": "not_run",
+    "partner": "planned"
+  }
+}

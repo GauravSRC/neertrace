@@ -1,0 +1,28 @@
+name: Review gates
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: python -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
+      - run: npx playwright install --with-deps chromium
+      - run: npm run demo:seed
+      - run: npm run check
+      - run: .venv/bin/ruff check --select E9,F63,F7,F82 python tests
+      - run: node scripts/report.mjs --verify
+      - run: node scripts/py.mjs scripts/inspect_submission.py

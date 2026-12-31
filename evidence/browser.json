@@ -1,0 +1,14 @@
+{
+  "base": "http://127.0.0.1:4189",
+  "browser": "161.0.8219.4",
+  "timing": {
+    "native": 4670,
+    "coldOCR": 25160,
+    "offlineOCR": 4211,
+    "mixed": 8363
+  },
+  "requests": 196,
+  "offOrigin": 0,
+  "post": 0,
+  "exit": 0
+}

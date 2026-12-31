@@ -1,0 +1,29 @@
+{
+  "fingerprint": "594baa910d65d8f844c2cbdff27a59128f3e5b574c2cf08f768b3b7683c34f54",
+  "run": "16342ab64f79-4fb3ab51",
+  "source": "6faaac065f4f1deef9a52eab601a4b9e819ed1d4",
+  "count": {
+    "unicode": 3824,
+    "utf16": 3824,
+    "crlf": 3844
+  },
+  "files": {
+    "NeerTrace_Final_Report.pdf": {
+      "pages": 10,
+      "bytes": 315157,
+      "sha": "39ba5e4b7ecd3c40905faad057e3bfdaa866f229a376101cbb04ce4eb4452caa"
+    },
+    "NeerTrace_Final_Deck.pdf": {
+      "pages": 8,
+      "bytes": 300262,
+      "sha": "e7513683318ca05d9446639d8a88312432dd1db22a1c6fccf2ee2b385e28f0e7"
+    },
+    "NeerTrace_Evidence_Appendix.pdf": {
+      "pages": 5,
+      "bytes": 149198,
+      "sha": "4ee90fce59751ecde11c77fb544b0fbbd65ed939e88e73c0550ecd0c9e715392"
+    }
+  },
+  "demo": "https://neertrace.vercel.app",
+  "video": ""
+}

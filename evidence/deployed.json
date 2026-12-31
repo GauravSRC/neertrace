@@ -1,0 +1,14 @@
+{
+  "base": "https://neertrace.vercel.app",
+  "browser": "161.0.8219.4",
+  "timing": {
+    "native": 4822,
+    "coldOCR": 18768,
+    "offlineOCR": 11194,
+    "mixed": 21804
+  },
+  "requests": 168,
+  "offOrigin": 0,
+  "post": 0,
+  "exit": 0
+}

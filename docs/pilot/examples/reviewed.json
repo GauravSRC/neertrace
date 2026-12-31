@@ -1,0 +1,1551 @@
+{
+  "schema": "neertrace/1",
+  "id": "4f2424a8-e643-4920-87c2-6540f084bbbe",
+  "scope": "Approved records only",
+  "records": [
+    {
+      "schemaVersion": "1.0",
+      "id": "screen",
+      "hash": "b8cb4af7af83bf4daf5939acb1870ce318cf5cdcbfab57d4860096250712273a",
+      "name": "screen.pdf",
+      "mime": "application/pdf",
+      "bytes": 2340,
+      "classification": "synthetic",
+      "storage": "browser",
+      "run": "34843ed6-03c3-40bc-9f1b-cf45c1d8592b",
+      "engine": "PDF.js 6.5.438",
+      "language": "eng",
+      "started": "2026-12-31T12:17:31.112Z",
+      "config": "e0b5316e2ca767338c4013fa7fca83ddcf92ce30a0057828ef814814694c9ca5",
+      "status": "ok",
+      "pages": [
+        {
+          "size": [
+            600,
+            660
+          ],
+          "rendered": [
+            1440,
+            1584
+          ],
+          "crop": [
+            0,
+            0,
+            600,
+            660
+          ],
+          "rotation": 0,
+          "transform": [
+            2.4,
+            0,
+            0,
+            -2.4,
+            0,
+            1584
+          ],
+          "tokens": [
+            {
+              "id": "0",
+              "level": "span",
+              "text": "Reed Field Register",
+              "score": null,
+              "polygon": [
+                [
+                  0.06666666666666667,
+                  0.09231060606060608
+                ],
+                [
+                  0.41612499999999986,
+                  0.09231060606060608
+                ],
+                [
+                  0.41612499999999986,
+                  0.12640151515151518
+                ],
+                [
+                  0.06666666666666667,
+                  0.12640151515151518
+                ]
+              ]
+            },
+            {
+              "id": "1",
+              "level": "span",
+              "text": "Issuer: Reed Group",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.1609545454545454
+                ],
+                [
+                  0.2914833333333333,
+                  0.1609545454545454
+                ],
+                [
+                  0.2914833333333333,
+                  0.1819772727272727
+                ],
+                [
+                  0.07333333333333333,
+                  0.1819772727272727
+                ]
+              ]
+            },
+            {
+              "id": "2",
+              "level": "span",
+              "text": "Sample ID: W-017",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.19731818181818186
+                ],
+                [
+                  0.28310833333333335,
+                  0.19731818181818186
+                ],
+                [
+                  0.28310833333333335,
+                  0.21834090909090914
+                ],
+                [
+                  0.07333333333333333,
+                  0.21834090909090914
+                ]
+              ]
+            },
+            {
+              "id": "3",
+              "level": "span",
+              "text": "Site: East well",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.23368181818181818
+                ],
+                [
+                  0.23033333333333333,
+                  0.23368181818181818
+                ],
+                [
+                  0.23033333333333333,
+                  0.25470454545454546
+                ],
+                [
+                  0.07333333333333333,
+                  0.25470454545454546
+                ]
+              ]
+            },
+            {
+              "id": "4",
+              "level": "span",
+              "text": "Collected: 03/04/2026",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.27004545454545464
+                ],
+                [
+                  0.3165333333333334,
+                  0.27004545454545464
+                ],
+                [
+                  0.3165333333333334,
+                  0.2910681818181819
+                ],
+                [
+                  0.07333333333333333,
+                  0.2910681818181819
+                ]
+              ]
+            },
+            {
+              "id": "5",
+              "level": "span",
+              "text": "Reported: 2026-04-14",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.3064090909090909
+                ],
+                [
+                  0.31790833333333335,
+                  0.3064090909090909
+                ],
+                [
+                  0.31790833333333335,
+                  0.3274318181818182
+                ],
+                [
+                  0.07333333333333333,
+                  0.3274318181818182
+                ]
+              ]
+            },
+            {
+              "id": "6",
+              "level": "span",
+              "text": "Kind: Field screening",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.34277272727272734
+                ],
+                [
+                  0.3067583333333333,
+                  0.34277272727272734
+                ],
+                [
+                  0.3067583333333333,
+                  0.3637954545454546
+                ],
+                [
+                  0.07333333333333333,
+                  0.3637954545454546
+                ]
+              ]
+            },
+            {
+              "id": "7",
+              "level": "span",
+              "text": "Date order DD/MM/YYYY",
+              "score": null,
+              "polygon": [
+                [
+                  0.5333333333333333,
+                  0.3707060606060606
+                ],
+                [
+                  0.7789466666666667,
+                  0.3707060606060606
+                ],
+                [
+                  0.7789466666666667,
+                  0.3889257575757576
+                ],
+                [
+                  0.5333333333333333,
+                  0.3889257575757576
+                ]
+              ]
+            },
+            {
+              "id": "8",
+              "level": "span",
+              "text": "Analyte",
+              "score": null,
+              "polygon": [
+                [
+                  0.07666666666666666,
+                  0.40598181818181817
+                ],
+                [
+                  0.16094666666666665,
+                  0.40598181818181817
+                ],
+                [
+                  0.16094666666666665,
+                  0.4256030303030303
+                ],
+                [
+                  0.07666666666666666,
+                  0.4256030303030303
+                ]
+              ]
+            },
+            {
+              "id": "9",
+              "level": "span",
+              "text": "Result",
+              "score": null,
+              "polygon": [
+                [
+                  0.5,
+                  0.40598181818181817
+                ],
+                [
+                  0.5713066666666666,
+                  0.40598181818181817
+                ],
+                [
+                  0.5713066666666666,
+                  0.4256030303030303
+                ],
+                [
+                  0.5,
+                  0.4256030303030303
+                ]
+              ]
+            },
+            {
+              "id": "10",
+              "level": "span",
+              "text": "Unit",
+              "score": null,
+              "polygon": [
+                [
+                  0.7366666666666666,
+                  0.40598181818181817
+                ],
+                [
+                  0.7820266666666665,
+                  0.40598181818181817
+                ],
+                [
+                  0.7820266666666665,
+                  0.4256030303030303
+                ],
+                [
+                  0.7366666666666666,
+                  0.4256030303030303
+                ]
+              ]
+            },
+            {
+              "id": "11",
+              "level": "span",
+              "text": "Nitrate",
+              "score": null,
+              "polygon": [
+                [
+                  0.07666666666666666,
+                  0.46052727272727273
+                ],
+                [
+                  0.1453833333333333,
+                  0.46052727272727273
+                ],
+                [
+                  0.1453833333333333,
+                  0.4801484848484849
+                ],
+                [
+                  0.07666666666666666,
+                  0.4801484848484849
+                ]
+              ]
+            },
+            {
+              "id": "12",
+              "level": "span",
+              "text": "12.00",
+              "score": null,
+              "polygon": [
+                [
+                  0.5,
+                  0.46052727272727273
+                ],
+                [
+                  0.55838,
+                  0.46052727272727273
+                ],
+                [
+                  0.55838,
+                  0.4801484848484849
+                ],
+                [
+                  0.5,
+                  0.4801484848484849
+                ]
+              ]
+            },
+            {
+              "id": "13",
+              "level": "span",
+              "text": "mg/L",
+              "score": null,
+              "polygon": [
+                [
+                  0.7366666666666666,
+                  0.46052727272727273
+                ],
+                [
+                  0.7885366666666667,
+                  0.46052727272727273
+                ],
+                [
+                  0.7885366666666667,
+                  0.4801484848484849
+                ],
+                [
+                  0.7366666666666666,
+                  0.4801484848484849
+                ]
+              ]
+            },
+            {
+              "id": "14",
+              "level": "span",
+              "text": "Fluoride",
+              "score": null,
+              "polygon": [
+                [
+                  0.07666666666666666,
+                  0.5150727272727272
+                ],
+                [
+                  0.16094666666666665,
+                  0.5150727272727272
+                ],
+                [
+                  0.16094666666666665,
+                  0.5346939393939394
+                ],
+                [
+                  0.07666666666666666,
+                  0.5346939393939394
+                ]
+              ]
+            },
+            {
+              "id": "15",
+              "level": "span",
+              "text": "<0.05",
+              "score": null,
+              "polygon": [
+                [
+                  0.5,
+                  0.5150727272727272
+                ],
+                [
+                  0.5590333333333334,
+                  0.5150727272727272
+                ],
+                [
+                  0.5590333333333334,
+                  0.5346939393939394
+                ],
+                [
+                  0.5,
+                  0.5346939393939394
+                ]
+              ]
+            },
+            {
+              "id": "16",
+              "level": "span",
+              "text": "mg/L",
+              "score": null,
+              "polygon": [
+                [
+                  0.7366666666666666,
+                  0.5150727272727272
+                ],
+                [
+                  0.7885366666666667,
+                  0.5150727272727272
+                ],
+                [
+                  0.7885366666666667,
+                  0.5346939393939394
+                ],
+                [
+                  0.7366666666666666,
+                  0.5346939393939394
+                ]
+              ]
+            },
+            {
+              "id": "17",
+              "level": "span",
+              "text": "Reported concern: laboratory follow-up requested",
+              "score": null,
+              "polygon": [
+                [
+                  0.07666666666666666,
+                  0.7927727272727273
+                ],
+                [
+                  0.6725916666666666,
+                  0.7927727272727273
+                ],
+                [
+                  0.6725916666666666,
+                  0.8137954545454544
+                ],
+                [
+                  0.07666666666666666,
+                  0.8137954545454544
+                ]
+              ]
+            },
+            {
+              "id": "18",
+              "level": "span",
+              "text": "Retain this record with the subsequent collection.",
+              "score": null,
+              "polygon": [
+                [
+                  0.07666666666666666,
+                  0.8278545454545454
+                ],
+                [
+                  0.5113066666666666,
+                  0.8278545454545454
+                ],
+                [
+                  0.5113066666666666,
+                  0.8446727272727274
+                ],
+                [
+                  0.07666666666666666,
+                  0.8446727272727274
+                ]
+              ]
+            },
+            {
+              "id": "19",
+              "level": "span",
+              "text": "SYNTHETIC DOCUMENT",
+              "score": null,
+              "polygon": [
+                [
+                  0.06666666666666667,
+                  0.923309090909091
+                ],
+                [
+                  0.30110666666666663,
+                  0.923309090909091
+                ],
+                [
+                  0.30110666666666663,
+                  0.9401272727272728
+                ],
+                [
+                  0.06666666666666667,
+                  0.9401272727272728
+                ]
+              ]
+            },
+            {
+              "id": "20",
+              "level": "span",
+              "text": "/",
+              "score": null,
+              "polygon": [
+                [
+                  0.32334666666666667,
+                  0.923309090909091
+                ],
+                [
+                  0.3289066666666666,
+                  0.923309090909091
+                ],
+                [
+                  0.3289066666666666,
+                  0.9401272727272728
+                ],
+                [
+                  0.32334666666666667,
+                  0.9401272727272728
+                ]
+              ]
+            },
+            {
+              "id": "21",
+              "level": "span",
+              "text": "FICTIONAL DATA ONLY",
+              "score": null,
+              "polygon": [
+                [
+                  0.3511466666666668,
+                  0.923309090909091
+                ],
+                [
+                  0.5800266666666668,
+                  0.923309090909091
+                ],
+                [
+                  0.5800266666666668,
+                  0.9401272727272728
+                ],
+                [
+                  0.3511466666666668,
+                  0.9401272727272728
+                ]
+              ]
+            }
+          ],
+          "method": "PDF.js 6.5.438"
+        }
+      ],
+      "fields": [
+        {
+          "key": "Issuer",
+          "raw": "Reed Group",
+          "value": "Reed Group",
+          "page": 0,
+          "refs": [
+            "1"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Sample",
+          "raw": "W-017",
+          "value": "W-017",
+          "page": 0,
+          "refs": [
+            "2"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Site",
+          "raw": "East well",
+          "value": "East well",
+          "page": 0,
+          "refs": [
+            "3"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Collected",
+          "raw": "03/04/2026",
+          "value": "2026-04-03",
+          "page": 0,
+          "refs": [
+            "4"
+          ],
+          "reason": "Date order DD/MM/YYYY printed on source",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Reported",
+          "raw": "2026-04-14",
+          "value": "2026-04-14",
+          "page": 0,
+          "refs": [
+            "5"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Kind",
+          "raw": "Field screening",
+          "value": "Field screening",
+          "page": 0,
+          "refs": [
+            "6"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Analyte",
+          "raw": "Nitrate",
+          "value": "Nitrate",
+          "page": 0,
+          "refs": [
+            "11"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Result",
+          "raw": "12.00",
+          "value": "12.00",
+          "page": 0,
+          "refs": [
+            "12"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Unit",
+          "raw": "mg/L",
+          "value": "mg/L",
+          "page": 0,
+          "refs": [
+            "13"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Analyte 2",
+          "raw": "Fluoride",
+          "value": "Fluoride",
+          "page": 0,
+          "refs": [
+            "14"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Result 2",
+          "raw": "<0.05",
+          "value": "<0.05",
+          "page": 0,
+          "refs": [
+            "15"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Unit 2",
+          "raw": "mg/L",
+          "value": "mg/L",
+          "page": 0,
+          "refs": [
+            "16"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Concern",
+          "raw": "Reported concern: laboratory follow-up requested",
+          "value": "Reported concern: laboratory follow-up requested",
+          "page": 0,
+          "refs": [
+            "17"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        }
+      ],
+      "concern": "Reported concern: laboratory follow-up requested",
+      "rev": 5,
+      "audit": [
+        {
+          "actor": "Browser reviewer (simulation)",
+          "role": "approver",
+          "at": "2026-12-31T12:17:53.172Z",
+          "op": "edit",
+          "before": 1,
+          "after": 2,
+          "reason": "Date order DD/MM/YYYY printed on source",
+          "key": "Collected",
+          "value": "2026-04-03",
+          "old": "03/04/2026"
+        },
+        {
+          "actor": "Browser reviewer (simulation)",
+          "role": "approver",
+          "at": "2026-12-31T12:17:53.288Z",
+          "op": "approve",
+          "before": 2,
+          "after": 3,
+          "reason": "All listed fields checked against original",
+          "key": "",
+          "value": "",
+          "old": ""
+        },
+        {
+          "actor": "Browser reviewer (simulation)",
+          "role": "approver",
+          "at": "2026-12-31T12:17:53.513Z",
+          "op": "reject",
+          "before": 3,
+          "after": 4,
+          "reason": "Same sample rejected after comparison of source identifiers and dates",
+          "key": "other",
+          "value": "same_sample_record",
+          "old": ""
+        },
+        {
+          "actor": "Browser reviewer (simulation)",
+          "role": "approver",
+          "at": "2026-12-31T12:17:54.172Z",
+          "op": "link",
+          "before": 4,
+          "after": 5,
+          "reason": "Compared both reviewed sources at East well / 2026-04-10",
+          "key": "later",
+          "value": "followup_sample_for",
+          "old": ""
+        }
+      ],
+      "approved": 5,
+      "links": [
+        {
+          "target": "other",
+          "revision": 1,
+          "kind": "same_sample_record",
+          "decision": "rejected",
+          "evidence": "Same sample rejected after comparison of source identifiers and dates",
+          "reviewer": "Browser reviewer (simulation)",
+          "atRevision": 4
+        },
+        {
+          "target": "later",
+          "revision": 2,
+          "kind": "followup_sample_for",
+          "decision": "approved",
+          "evidence": "Compared both reviewed sources at East well / 2026-04-10",
+          "reviewer": "Browser reviewer (simulation)",
+          "atRevision": 5
+        }
+      ],
+      "disposition": "",
+      "observations": [
+        {
+          "issuer": "Reed Group",
+          "site": "East well",
+          "sample": "W-017",
+          "collected": "2026-04-03",
+          "reported": "2026-04-14",
+          "kind": "Field screening",
+          "analyte": "Nitrate",
+          "basis": "nitrate",
+          "result": "12.00",
+          "qualifier": "=",
+          "unit": "mg/L",
+          "method": "",
+          "volume": "",
+          "concern": "Reported concern: laboratory follow-up requested",
+          "disposition": "no disposition",
+          "source": "b8cb4af7af83bf4daf5939acb1870ce318cf5cdcbfab57d4860096250712273a",
+          "revision": 5,
+          "reviewer": "Browser reviewer (simulation)",
+          "action": "link",
+          "status": "reviewed",
+          "refs": "1/12"
+        },
+        {
+          "issuer": "Reed Group",
+          "site": "East well",
+          "sample": "W-017",
+          "collected": "2026-04-03",
+          "reported": "2026-04-14",
+          "kind": "Field screening",
+          "analyte": "Fluoride",
+          "basis": "fluoride",
+          "result": "<0.05",
+          "qualifier": "<",
+          "unit": "mg/L",
+          "method": "",
+          "volume": "",
+          "concern": "Reported concern: laboratory follow-up requested",
+          "disposition": "no disposition",
+          "source": "b8cb4af7af83bf4daf5939acb1870ce318cf5cdcbfab57d4860096250712273a",
+          "revision": 5,
+          "reviewer": "Browser reviewer (simulation)",
+          "action": "link",
+          "status": "reviewed",
+          "refs": "1/15"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "later",
+      "hash": "34ed8da168e09ef3423fc1dda5c4d639d16c54326c9cd5d94ce8d693b9c735a7",
+      "name": "later.pdf",
+      "mime": "application/pdf",
+      "bytes": 2145,
+      "classification": "synthetic",
+      "storage": "browser",
+      "run": "a8c6e53d-8aeb-4dcf-b99a-bedb6465a4f5",
+      "engine": "PDF.js 6.5.438",
+      "language": "eng",
+      "started": "2026-12-31T12:17:41.062Z",
+      "config": "e0b5316e2ca767338c4013fa7fca83ddcf92ce30a0057828ef814814694c9ca5",
+      "status": "ok",
+      "pages": [
+        {
+          "size": [
+            600,
+            660
+          ],
+          "rendered": [
+            1440,
+            1584
+          ],
+          "crop": [
+            0,
+            0,
+            600,
+            660
+          ],
+          "rotation": 0,
+          "transform": [
+            2.4,
+            0,
+            0,
+            -2.4,
+            0,
+            1584
+          ],
+          "tokens": [
+            {
+              "id": "0",
+              "level": "span",
+              "text": "Vale Laboratory",
+              "score": null,
+              "polygon": [
+                [
+                  0.06666666666666667,
+                  0.09231060606060608
+                ],
+                [
+                  0.3640833333333333,
+                  0.09231060606060608
+                ],
+                [
+                  0.3640833333333333,
+                  0.12640151515151518
+                ],
+                [
+                  0.06666666666666667,
+                  0.12640151515151518
+                ]
+              ]
+            },
+            {
+              "id": "1",
+              "level": "span",
+              "text": "Issuer: Vale Lab",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.1609545454545454
+                ],
+                [
+                  0.25398333333333334,
+                  0.1609545454545454
+                ],
+                [
+                  0.25398333333333334,
+                  0.1819772727272727
+                ],
+                [
+                  0.07333333333333333,
+                  0.1819772727272727
+                ]
+              ]
+            },
+            {
+              "id": "2",
+              "level": "span",
+              "text": "Sample ID: L-208",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.19731818181818186
+                ],
+                [
+                  0.2747833333333334,
+                  0.19731818181818186
+                ],
+                [
+                  0.2747833333333334,
+                  0.21834090909090914
+                ],
+                [
+                  0.07333333333333333,
+                  0.21834090909090914
+                ]
+              ]
+            },
+            {
+              "id": "3",
+              "level": "span",
+              "text": "Site: East well",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.23368181818181818
+                ],
+                [
+                  0.23033333333333333,
+                  0.23368181818181818
+                ],
+                [
+                  0.23033333333333333,
+                  0.25470454545454546
+                ],
+                [
+                  0.07333333333333333,
+                  0.25470454545454546
+                ]
+              ]
+            },
+            {
+              "id": "4",
+              "level": "span",
+              "text": "Collected: 2026-04-10",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.27004545454545464
+                ],
+                [
+                  0.3192833333333334,
+                  0.27004545454545464
+                ],
+                [
+                  0.3192833333333334,
+                  0.2910681818181819
+                ],
+                [
+                  0.07333333333333333,
+                  0.2910681818181819
+                ]
+              ]
+            },
+            {
+              "id": "5",
+              "level": "span",
+              "text": "Reported: 2026-04-14",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.3064090909090909
+                ],
+                [
+                  0.31790833333333335,
+                  0.3064090909090909
+                ],
+                [
+                  0.31790833333333335,
+                  0.3274318181818182
+                ],
+                [
+                  0.07333333333333333,
+                  0.3274318181818182
+                ]
+              ]
+            },
+            {
+              "id": "6",
+              "level": "span",
+              "text": "Kind: Laboratory",
+              "score": null,
+              "polygon": [
+                [
+                  0.07333333333333333,
+                  0.34277272727272734
+                ],
+                [
+                  0.25675833333333337,
+                  0.34277272727272734
+                ],
+                [
+                  0.25675833333333337,
+                  0.3637954545454546
+                ],
+                [
+                  0.07333333333333333,
+                  0.3637954545454546
+                ]
+              ]
+            },
+            {
+              "id": "7",
+              "level": "span",
+              "text": "Analyte",
+              "score": null,
+              "polygon": [
+                [
+                  0.07666666666666666,
+                  0.40598181818181817
+                ],
+                [
+                  0.16094666666666665,
+                  0.40598181818181817
+                ],
+                [
+                  0.16094666666666665,
+                  0.4256030303030303
+                ],
+                [
+                  0.07666666666666666,
+                  0.4256030303030303
+                ]
+              ]
+            },
+            {
+              "id": "8",
+              "level": "span",
+              "text": "Result",
+              "score": null,
+              "polygon": [
+                [
+                  0.5,
+                  0.40598181818181817
+                ],
+                [
+                  0.5713066666666666,
+                  0.40598181818181817
+                ],
+                [
+                  0.5713066666666666,
+                  0.4256030303030303
+                ],
+                [
+                  0.5,
+                  0.4256030303030303
+                ]
+              ]
+            },
+            {
+              "id": "9",
+              "level": "span",
+              "text": "Unit",
+              "score": null,
+              "polygon": [
+                [
+                  0.7366666666666666,
+                  0.40598181818181817
+                ],
+                [
+                  0.7820266666666665,
+                  0.40598181818181817
+                ],
+                [
+                  0.7820266666666665,
+                  0.4256030303030303
+                ],
+                [
+                  0.7366666666666666,
+                  0.4256030303030303
+                ]
+              ]
+            },
+            {
+              "id": "10",
+              "level": "span",
+              "text": "Nitrate as N",
+              "score": null,
+              "polygon": [
+                [
+                  0.07666666666666666,
+                  0.46052727272727273
+                ],
+                [
+                  0.19984333333333332,
+                  0.46052727272727273
+                ],
+                [
+                  0.19984333333333332,
+                  0.4801484848484849
+                ],
+                [
+                  0.07666666666666666,
+                  0.4801484848484849
+                ]
+              ]
+            },
+            {
+              "id": "11",
+              "level": "span",
+              "text": "0.6",
+              "score": null,
+              "polygon": [
+                [
+                  0.5,
+                  0.46052727272727273
+                ],
+                [
+                  0.5324333333333333,
+                  0.46052727272727273
+                ],
+                [
+                  0.5324333333333333,
+                  0.4801484848484849
+                ],
+                [
+                  0.5,
+                  0.4801484848484849
+                ]
+              ]
+            },
+            {
+              "id": "12",
+              "level": "span",
+              "text": "mg/L",
+              "score": null,
+              "polygon": [
+                [
+                  0.7366666666666666,
+                  0.46052727272727273
+                ],
+                [
+                  0.7885366666666667,
+                  0.46052727272727273
+                ],
+                [
+                  0.7885366666666667,
+                  0.4801484848484849
+                ],
+                [
+                  0.7366666666666666,
+                  0.4801484848484849
+                ]
+              ]
+            },
+            {
+              "id": "13",
+              "level": "span",
+              "text": "E. coli",
+              "score": null,
+              "polygon": [
+                [
+                  0.07666666666666666,
+                  0.5150727272727272
+                ],
+                [
+                  0.14020333333333332,
+                  0.5150727272727272
+                ],
+                [
+                  0.14020333333333332,
+                  0.5346939393939394
+                ],
+                [
+                  0.07666666666666666,
+                  0.5346939393939394
+                ]
+              ]
+            },
+            {
+              "id": "14",
+              "level": "span",
+              "text": "0",
+              "score": null,
+              "polygon": [
+                [
+                  0.5,
+                  0.5150727272727272
+                ],
+                [
+                  0.5129733333333333,
+                  0.5150727272727272
+                ],
+                [
+                  0.5129733333333333,
+                  0.5346939393939394
+                ],
+                [
+                  0.5,
+                  0.5346939393939394
+                ]
+              ]
+            },
+            {
+              "id": "15",
+              "level": "span",
+              "text": "CFU/100 mL",
+              "score": null,
+              "polygon": [
+                [
+                  0.7366666666666666,
+                  0.5150727272727272
+                ],
+                [
+                  0.8689199999999999,
+                  0.5150727272727272
+                ],
+                [
+                  0.8689199999999999,
+                  0.5346939393939394
+                ],
+                [
+                  0.7366666666666666,
+                  0.5346939393939394
+                ]
+              ]
+            },
+            {
+              "id": "16",
+              "level": "span",
+              "text": "SYNTHETIC DOCUMENT",
+              "score": null,
+              "polygon": [
+                [
+                  0.06666666666666667,
+                  0.923309090909091
+                ],
+                [
+                  0.30110666666666663,
+                  0.923309090909091
+                ],
+                [
+                  0.30110666666666663,
+                  0.9401272727272728
+                ],
+                [
+                  0.06666666666666667,
+                  0.9401272727272728
+                ]
+              ]
+            },
+            {
+              "id": "17",
+              "level": "span",
+              "text": "/",
+              "score": null,
+              "polygon": [
+                [
+                  0.32334666666666667,
+                  0.923309090909091
+                ],
+                [
+                  0.3289066666666666,
+                  0.923309090909091
+                ],
+                [
+                  0.3289066666666666,
+                  0.9401272727272728
+                ],
+                [
+                  0.32334666666666667,
+                  0.9401272727272728
+                ]
+              ]
+            },
+            {
+              "id": "18",
+              "level": "span",
+              "text": "FICTIONAL DATA ONLY",
+              "score": null,
+              "polygon": [
+                [
+                  0.3511466666666668,
+                  0.923309090909091
+                ],
+                [
+                  0.5800266666666668,
+                  0.923309090909091
+                ],
+                [
+                  0.5800266666666668,
+                  0.9401272727272728
+                ],
+                [
+                  0.3511466666666668,
+                  0.9401272727272728
+                ]
+              ]
+            }
+          ],
+          "method": "PDF.js 6.5.438"
+        }
+      ],
+      "fields": [
+        {
+          "key": "Issuer",
+          "raw": "Vale Lab",
+          "value": "Vale Lab",
+          "page": 0,
+          "refs": [
+            "1"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Sample",
+          "raw": "L-208",
+          "value": "L-208",
+          "page": 0,
+          "refs": [
+            "2"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Site",
+          "raw": "East well",
+          "value": "East well",
+          "page": 0,
+          "refs": [
+            "3"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Collected",
+          "raw": "2026-04-10",
+          "value": "2026-04-10",
+          "page": 0,
+          "refs": [
+            "4"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Reported",
+          "raw": "2026-04-14",
+          "value": "2026-04-14",
+          "page": 0,
+          "refs": [
+            "5"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Kind",
+          "raw": "Laboratory",
+          "value": "Laboratory",
+          "page": 0,
+          "refs": [
+            "6"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Analyte",
+          "raw": "Nitrate as N",
+          "value": "Nitrate as N",
+          "page": 0,
+          "refs": [
+            "10"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Result",
+          "raw": "0.6",
+          "value": "0.6",
+          "page": 0,
+          "refs": [
+            "11"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Unit",
+          "raw": "mg/L",
+          "value": "mg/L",
+          "page": 0,
+          "refs": [
+            "12"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Analyte 2",
+          "raw": "E. coli",
+          "value": "E. coli",
+          "page": 0,
+          "refs": [
+            "13"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Result 2",
+          "raw": "0",
+          "value": "0",
+          "page": 0,
+          "refs": [
+            "14"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        },
+        {
+          "key": "Unit 2",
+          "raw": "CFU/100 mL",
+          "value": "CFU/100 mL",
+          "page": 0,
+          "refs": [
+            "15"
+          ],
+          "reason": "",
+          "status": "human_confirmed"
+        }
+      ],
+      "concern": "",
+      "rev": 2,
+      "audit": [
+        {
+          "actor": "Browser reviewer (simulation)",
+          "role": "approver",
+          "at": "2026-12-31T12:17:54.025Z",
+          "op": "approve",
+          "before": 1,
+          "after": 2,
+          "reason": "All listed fields checked against original",
+          "key": "",
+          "value": "",
+          "old": ""
+        }
+      ],
+      "approved": 2,
+      "links": [],
+      "disposition": "",
+      "observations": [
+        {
+          "issuer": "Vale Lab",
+          "site": "East well",
+          "sample": "L-208",
+          "collected": "2026-04-10",
+          "reported": "2026-04-14",
+          "kind": "Laboratory",
+          "analyte": "Nitrate as N",
+          "basis": "nitrate-as-n",
+          "result": "0.6",
+          "qualifier": "=",
+          "unit": "mg/L",
+          "method": "",
+          "volume": "",
+          "concern": "",
+          "disposition": "no disposition",
+          "source": "34ed8da168e09ef3423fc1dda5c4d639d16c54326c9cd5d94ce8d693b9c735a7",
+          "revision": 2,
+          "reviewer": "Browser reviewer (simulation)",
+          "action": "approve",
+          "status": "reviewed",
+          "refs": "1/11"
+        },
+        {
+          "issuer": "Vale Lab",
+          "site": "East well",
+          "sample": "L-208",
+          "collected": "2026-04-10",
+          "reported": "2026-04-14",
+          "kind": "Laboratory",
+          "analyte": "E. coli",
+          "basis": "e. coli",
+          "result": "0",
+          "qualifier": "=",
+          "unit": "CFU/100 mL",
+          "method": "CFU",
+          "volume": "100 mL",
+          "concern": "",
+          "disposition": "no disposition",
+          "source": "34ed8da168e09ef3423fc1dda5c4d639d16c54326c9cd5d94ce8d693b9c735a7",
+          "revision": 2,
+          "reviewer": "Browser reviewer (simulation)",
+          "action": "approve",
+          "status": "reviewed",
+          "refs": "1/14"
+        }
+      ]
+    }
+  ]
+}

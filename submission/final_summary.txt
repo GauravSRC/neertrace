@@ -1,0 +1,21 @@
+NeerTrace | Evidence-linked water-test follow-up
+
+Gaurav Singh, IIT (BHU) Varanasi · individual entry under outlier
+
+A coordinator receives a field screening record for W-017 and a laboratory report for W-071. Both describe the same well. A single mistaken link could hide an outstanding request for follow-up. I built NeerTrace to let a reviewer trace each proposed value back to the document and decide what belongs together.
+
+Stage 3 described a design. I have since built a working browser application, an authenticated local service, an original synthetic benchmark and a proposed offline handoff. A reviewer can load a small PDF, PNG or JPEG, inspect the source highlight, correct a date with a reason, reject the wrong sample and approve a later collection as a separate follow-up. Reviewed revisions export as CSV and JSON. Changes require review again. A reported concern stays open until a separate authorized decision with reviewed evidence.
+
+The browser uses PDF.js for native text and Tesseract for images. Uploads stay in memory by default. Offline OCR requires a prior asset download. The private prototype runs on loopback with SQLite, signed sessions and role checks. The browser role is a simulation. No public API key is required.
+
+I recorded this synthetic evaluation (local CPU, 16342ab64f79-4fb3ab51). The cohort covered 48 synthetic cases · 84 single-page documents · 21 held-out documents · 3 held-out layouts. On the held-out answerable rows the PDFium / RapidOCR one-pass baseline returned 9 / 38 exact tuples (23.7%). Exactness requires issuer, site, sample, collection date, analyte and basis, result with qualifier and unit. Unresolved required values count against the total. Rule-based filtering gave 9 / 38 and bounded crop rereading gave 9 / 38. VLM not run · GEMINI not run. The case-resampled descriptive interval for one pass was 3.3% to 44.2%. These layouts come from one generator. They cannot establish performance in real laboratories.
+
+On these same source bytes, the text-only control recovered 2 / 38 complete tuples. Raster-only documents give that control no usable text. An independent Chromium run with PDF.js and English Tesseract returned 15 / 38 on the same held-out pages. It matched 0 / 12 rows on Hindi-labelled forms and proposed the wrong same-sample link in 1 of 9 pairs. This is a concrete reason to check identity before approving any link. The one-pass pipeline proposed 26 / 38 complete tuples. Of these, 17 had at least one incorrect component. 9 had both an exact reading and the expected result-row association. The source-region check uses the center of the supporting tokens. It cannot establish a correct table cell. In the Python one-pass run, among 9 related document pairs, 0 received a wrong same-sample proposal and 9 were left unresolved. These are software proposals measured before a human decision. The benchmark does not tell us whether a reviewer would accept a mistaken link.
+
+English, mixed and Hindi-labelled forms expose weaknesses in header and row recognition. An OCR score never approves a record. A blank, not tested, not detected, BDL and zero have different meanings. A less-than sign is preserved without inventing a detection limit. No chemical prediction, potability judgment or treatment advice is generated.
+
+My background in Industrial Chemistry, river monitoring and document-grounded extraction informed the focus on sample identity, method and source evidence. The next step is a permission-cleared shadow review with two independent annotators and a receiving-system mapping exercise. There is no measured human time saving, authority integration or endorsement. Pilot workflow and export package prepared; partner validation pending.
+
+Application https://neertrace.vercel.app
+
+Repository https://github.com/GauravSRC/neertrace

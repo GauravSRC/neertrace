@@ -4,6 +4,16 @@
 main:focus-visible {
   outline: none;
 }
+.measures {
+  margin-top: 24px;
+}
+.measures .panel {
+  margin: 0;
+}
+.measures progress {
+  width: 100%;
+  margin: 6px 0 14px;
+}
 * {
   box-sizing: border-box;
 }
